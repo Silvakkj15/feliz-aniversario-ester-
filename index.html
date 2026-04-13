@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Feliz Aniversário, Ester 💜</title>
+    <style>
+        /* Reset e configurações base */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Georgia', serif;
+            line-height: 1.7;
+            color: #333;
+            overflow-x: hidden;
+        }
+
+        /* Tela inicial */
+        .splash {
+            height: 100vh;
+            background: linear-gradient(135deg, #f3e5f5 0%, #e1bee7 50%, #ce93d8 100%);
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            position: relative;
+        }
+
+        .splash h1 {
+            font-size: clamp(2.5rem, 8vw, 5rem);
+            color: #6a1b9a;
+            margin-bottom: 2rem;
+            animation: glow 2s ease-in-out infinite alternate;
+        }
+
+        @keyframes glow {
+            from { text-shadow: 0 0 20px #ab47bc; }
+            to { text-shadow: 0 0 30px #ab47bc, 0 0 40px #ab47bc; }
+        }
+
+        .splash-btn {
+            background: linear-gradient(45deg, #ab47bc, #ce93d8);
+            color: white;
+            border: none;
+            padding: 1rem 2.5rem;
+            font-size: 1.2rem;
+            border-radius: 50px;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 10px 30px rgba(171, 71, 188, 0.3);
+        }
+
+        .splash-btn:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 15px 40px rgba(171, 71, 188, 0.4);
+        }
+
+        /* Conteúdo principal */
+        .main-content {
+            min-height: 100vh;
+            background: linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%);
+            padding: 4rem 2rem;
+            max-width: 900px;
+            margin: 0 auto;
+        }
+
+        .section {
+            background: white;
+            margin: 3rem 0;
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 50px rgba(0,0,0,0.1);
+            opacity: 0;
+            transform: translateY(50px);
+            transition: all 0.8s ease;
+        }
+
+        .section.visible {
+            opacity: 1;
+            transform: translateY(0);
+        }
+
+        .section h2 {
+            color: #6a1b9a;
+            font-size: 2rem;
+            margin-bottom: 1.5rem;
+            text-align: center;
+        }
+
+        .section h3 {
+            color: #ab47bc;
+            font-size: 1.5rem;
+            margin: 1.5rem 0 1rem;
+        }
+
+        .section p {
+            font-size: 1.1rem;
+            margin-bottom: 1rem;
+            text-align: justify;
+        }
+
+        .highlight {
+            background: linear-gradient(135deg, #e1bee7, #f3e5f5);
+            padding: 2rem;
+            border-radius: 15px;
+            border-left: 5px solid #ab47bc;
+            margin: 2rem 0;
+        }
+
+        /* Imagens */
+        .image-container {
+            text-align: center;
+            margin: 3rem 0;
+        }
+
+        .image-container img {
+            max-width: 100%;
+            height: auto;
+            border-radius: 15px;
+            box-shadow: 0 20px 60px rgba(0,0,0,0.15);
+            transition: transform 0.5s ease;
+        }
+
+        .image-container img:hover {
+            transform: scale(1.02);
+        }
+
+        /* Final */
+        .final-section {
+            text-align: center;
+            background: linear-gradient(135deg, #ab47bc, #ce93d8);
+            color: white;
+            padding: 4rem 2rem;
+            margin-top: 4rem;
+        }
+
+        /* Responsivo */
+        @media (max-width: 768px) {
+            .main-content, .section {
+                padding: 2rem 1rem;
+            }
+            
+            .section {
+                margin: 2rem 0;
+            }
+        }
+
+        /* Scroll suave */
+        html {
+            scroll-behavior: smooth;
+        }
+    </style>
+</head>
+<body>
+
+    <!-- TELA INICIAL -->
+    <div id="splash" class="splash">
+        <h1>Feliz aniversário, Ester 💜</h1>
+        <button class="splash-btn" onclick="startExperience()">Clique para continuar</button>
+    </div>
+
+    <!-- CONTEÚDO PRINCIPAL -->
+    <div id="mainContent" class="main-content" style="display: none;">
+
+        <!-- #PARAESTER -->
+        <div class="section" data-section="1">
+            <h2>#PARAESTER</h2>
+            <div class="highlight">
+                <p><strong>Para essa garota maravilhosa!</strong></p>
+                <p>Você é a melhor duo que eu já joguei. Todas as partidas que ganhamos e até as que perdemos, pode ter certeza que fiquei muito feliz de estar jogando com você.</p>
+                <p>Admiro demais o seu jeito de jogar, seu senso de humor e toda a bondade que você carrega. É incrível como você consegue fazer qualquer momento divertido e especial.</p>
+                <p>Espero poder jogar mais com você e levar essa amizade até a morte ❤.</p>
+                <p><strong>Obrigado por ser essa pessoa incrível que ilumina meus dias!</strong></p>
+                <p><strong>Um brinde à nossa amizade</strong></p>
+            </div>
+        </div>
+
+        <!-- Imagem 1 -->
+        <div class="image-container">
+            <img src="file:///C:/Users/GAME/Pictures/Ester%201.PNG" alt="Ester 1" loading="lazy">
+        </div>
+
+        <!-- 01 Carinho e Admiração -->
+        <div class="section" data-section="2">
+            <h3>01</h3>
+            <h2>Carinho e Admiração</h2>
+            <p>Ester, ter a tua amizade é saber que nunca se caminha só. Admiro profundamente a tua autenticidade, o teu sorriso que ilumina qualquer conversa e a força doce com que abraças a vida. Este espaço é dedicado a ti, um pequeno gesto para celebrar o laço profundo que nos une e a gratidão que sinto por te ter ao meu lado. Que este novo ciclo seja tão radiante quanto a tua alma.</p>
+        </div>
+
+        <!-- 02 Momentos e Conexão -->
+        <div class="section" data-section="3">
+            <h3>02</h3>
+            <h2>Momentos e Conexão</h2>
+            <p>Ester, cada risada, cada partida de FF e cada conversa que tivemos me lembra o quanto é especial ter você por perto. É incrível como o teu jeito único transforma momentos simples em memórias inesquecíveis. Que possamos continuar compartilhando alegrias, zoeiras e apoio, sempre fortalecendo essa amizade que já significa tanto para mim.</p>
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="image-container">
+            <img src="file:///C:/Users/GAME/Pictures/Ester.PNG" alt="Ester" loading="lazy">
+        </div>
+
+        <!-- 03 Gratidão e Futuro -->
+        <div class="section" data-section="4">
+            <h3>03</h3>
+            <h2>Gratidão e Futuro</h2>
+            <p>Ester, saber que posso contar contigo e que você compartilha da tua energia positiva comigo é um presente raro. Admiro teu senso de humor, tua bondade e a forma leve como enfrenta a vida. Que possamos continuar cultivando essa amizade verdadeira, crescendo juntos e celebrando cada instante, com a certeza de que momentos especiais como esses ainda estão por vir.</p>
+        </div>
+
+        <!-- Seção especial -->
+        <div class="section" data-section="5">
+            <h2 style="font-size: 2.5rem;">Ester, sua essência é luz</h2>
+            <div class="highlight">
+                <p>Neste dia tão especial, celebramos a pessoa extraordinária que você é. Sua amizade e carinho iluminam o caminho de todos que estão ao seu redor.</p>
+                <p style="font-size: 2rem; margin-top: 2rem;"><strong>Feliz aniversário, Ester 🎉</strong></p>
+            </div>
+        </div>
+
+        <!-- Texto longo -->
+        <div class="section" data-section="6">
+            <div class="highlight">
+                <p><strong>Hoje é um dia especial…</strong> não só pelo aniversário, mas porque é o dia de alguém que se tornou uma presença importante na minha vida, mesmo em tão pouco tempo. É engraçado pensar como tudo começou: uma partida de Free Fire, algumas conversas aleatórias, e de repente você já faz parte da minha rotina de um jeito que eu nem percebia.</p>
+                
+                <p><strong>O que mais me chama atenção é o seu jeito de ser.</strong> Desde que te conheci, percebi que você trata as pessoas de uma forma diferente: com carinho, atenção e respeito. Não é só sobre ser fofa ou engraçada — é sobre como você consegue tornar momentos simples especiais. Como quando jogamos juntos, ou até nas pequenas conversas que temos… dá pra sentir que você coloca algo de bom em tudo.</p>
+                
+                <p><strong>Eu admiro isso em você. Sério,</strong> o jeito que você fala, que ri, que se importa com coisas pequenas e grandes… isso faz diferença. Cada detalhe seu, mesmo aqueles que parecem insignificantes, deixa tudo mais leve e divertido. E sabe o que é curioso? Mesmo que eu não fale, eu percebo essas coisas. Eu noto como você é especial, sem precisar de grandes gestos.</p>
+                
+                <p><strong>Quando penso nos momentos que passamos juntos,</strong> seja jogando, conversando ou só rindo de coisas bobas, sinto uma mistura de alegria e conforto. E é incrível perceber que dá pra ser você mesma, sem medo, e ainda assim sentir que a outra pessoa realmente te entende.</p>
+                
+                <p><strong>Eu espero de coração que esse novo ano da sua vida</strong> seja cheio de coisas boas: momentos de felicidade, descobertas, risadas e conquistas. Que você continue sendo essa pessoa incrível, que consegue fazer a diferença no dia de alguém sem nem perceber.</p>
+                
+                <p><strong>E mesmo que a vida seja corrida</strong> ou que às vezes a gente fique longe do celular, é bom saber que existem pessoas que fazem a diferença na nossa rotina. É bom perceber que, mesmo sem palavras diretas, o cuidado e a atenção que alguém demonstra podem transformar um dia comum em algo especial.</p>
+                
+                <p style="font-size: 2rem; text-align: center; margin-top: 2rem;"><strong>Feliz aniversário, Ester. Que você continue sendo você, porque isso, do jeito que é, faz toda diferença. 💜</strong></p>
+            </div>
+        </div>
+
+        <!-- Final -->
+        <div class="final-section" data-section="7">
+            <h2 style="font-size: 3rem; margin-bottom: 2rem;">Feliz aniversário Ester!</h2>
+            <p style="font-size: 1.3rem; margin-bottom: 2rem;"><strong>Com carinho, apenas para você</strong></p>
+            <p style="font-size: 1.2rem;"><strong>Sempre que precisar desabafar ou apenas conversar, pode contar comigo (não guarde suas mágoas sozinha) sempre, esteja ciente que estou aqui pro que der e vinher, se o mundo tiver contra você eu estarei contra o mundo 🦁❤</strong></p>
+        </div>
+
+    </div>
+
+    <script>
+        // Função para iniciar a experiência
+        function startExperience() {
+            document.getElementById('splash').style.transform = 'scale(0.95)';
+            document.getElementById('splash').style.opacity = '0';
+            setTimeout(() => {
+                document.getElementById('splash').style.display = 'none';
+                document.getElementById('mainContent').style.display = 'block';
+                document.body.style.background = 'linear-gradient(135deg, #fafafa 0%, #f5f5f5 100%)';
+                // Revela seções gradualmente
+                revealSections();
+            }, 500);
+        }
+
+        // Revela seções com animação
+        function revealSections() {
+            const sections = document.querySelectorAll('.section');
+            sections.forEach((section, index) => {
+                setTimeout(() => {
+                    section.classList.add('visible');
+                }, index * 300);
+            });
+        }
+
+        // Intersection Observer para scroll reveal (melhora experiência)
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('visible');
+                }
+            });
+        });
+
+        document.querySelectorAll('.section').forEach(section => {
+            observer.observe(section);
+        });
+
+        // Suaviza scroll entre seções
+        document.querySelectorAll('h2, h3').forEach(header => {
+            header.style.cursor = 'pointer';
+            header.onclick = () => header.scrollIntoView({ behavior: 'smooth' });
+        });
+    </script>
+</body>
+</html>
